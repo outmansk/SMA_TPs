@@ -26,10 +26,14 @@ Le dépôt est structuré en sous-dossiers indépendants pour chaque TP :
   - `screenshots/` : Captures d'écran des sorties.
   - `.env.example` : Modèle de configuration des variables d'environnement.
 
-### 📓 [TP3 : Systèmes Multi-Agents](./TP3_Systemes_Multi_Agents/)
-* **Description** : Conception et implémentation de systèmes multi-agents (SMA) collaboratifs pour résoudre des tâches complexes distribuées.
+### 📓 [TP3 : Descente de Gradient, K-NN & RAG](./TP3_Systemes_Multi_Agents/)
+* **Description** : Étude théorique et implémentation de la Descente de Gradient pour la Régression Linéaire, application de K-NN pour la vision par ordinateur, et construction d'un système RAG (Retrieval-Augmented Generation) complet avec évaluation de fidélité et interface graphique Streamlit.
 * **Fichiers** :
-  - `systemmultiagents.ipynb` : Implémentations et simulations des agents de communication et de décision.
+  - `systemmultiagents.ipynb` : Notebook traitant de la Descente de Gradient et de la classification de chiffres manuscrits via K-NN.
+  - `rag.ipynb` : Notebook d'étude et d'implémentation du pipeline RAG avec évaluation Groundness.
+  - `rag.py` : Application interactive Streamlit (Chatbot) pour le chargement de PDF et la génération de réponses intelligentes.
+  - `REPONSES.md` : Rapport théorique et pratique de synthèse complet pour le TP3.
+  - `pdfs/` : Dossier contenant le document d'étude PDF de référence (`nc346.pdf`).
 
 ---
 
