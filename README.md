@@ -1,103 +1,51 @@
-# TP2: Prompt Engineering - Sentiment Analysis
+# 🎓 Travaux Pratiques - Intelligence Artificielle S4
 
-## 📋 Informations
+Ce dépôt regroupe l'ensemble des Travaux Pratiques (TP) réalisés dans le cadre du module **Intelligence Artificielle & Systèmes Multi-Agents (S4)**.
 
-- **Étudiant:** Outman
-- **Date:** 23 Mai 2026
-- **Matière:** Systèmes Multi-Agents / LLM
-- **Professeur:** Enseignant de SMA
+**Étudiant :** Outman skikin  
+**Année Universitaire :** 2025-2026  
 
 ---
 
-## 🎯 Objectifs
+## 📂 Organisation du Dépôt
 
-- Présenter les LLM comme outil efficace pour les problèmes de classification
-- Illustrer l'ingénierie des prompts pour l'analyse de sentiment
-- Construire et évaluer les LLM sur des tâches de classification
+Le dépôt est structuré en sous-dossiers indépendants pour chaque TP :
+
+### 📓 [TP1 : Rétropropagation de l'Erreur](./TP1_Retropropagation/)
+* **Description** : Implémentation et étude du processus de rétropropagation de l'erreur dans un réseau de neurones artificiels (Multi-Layer Perceptron).
+* **Fichiers** :
+  - `TP-RetropropagationErreure.ipynb` : Notebook principal contenant le modèle, l'entraînement et l'analyse de convergence.
+
+### 📓 [TP2 : Prompt Engineering & Analyse de Sentiment](./TP2_Prompt_Engineering/)
+* **Description** : Utilisation des grands modèles de langage (LLM) pour des tâches de classification de texte (analyse de sentiment), tokenisation via Tiktoken et comparaison d'API (OpenAI vs Ollama local).
+* **Fichiers** :
+  - `prompttoken.ipynb` : Notebook complet avec tests d'API et simulation de tokenisation.
+  - `REPONSES.md` : Rapport de TP complet avec toutes les réponses rédigées.
+  - `screenshots/` : Captures d'écran des sorties.
+  - `.env.example` : Modèle de configuration des variables d'environnement.
+
+### 📓 [TP3 : Systèmes Multi-Agents](./TP3_Systemes_Multi_Agents/)
+* **Description** : Conception et implémentation de systèmes multi-agents (SMA) collaboratifs pour résoudre des tâches complexes distribuées.
+* **Fichiers** :
+  - `systemmultiagents.ipynb` : Implémentations et simulations des agents de communication et de décision.
 
 ---
 
-## 📁 Structure du Dossier
+## 🚀 Comment exécuter les TPs ?
 
-```
-SMA_TokPr/
-├── prompttoken.ipynb          ← Notebook principal
-├── REPONSES.md                ← Réponses détaillées complétées
-├── .env.example               ← Configuration template
-├── .gitignore                 ← Pour protéger le .env réel
-└── README.md                  ← Ce fichier (Description et résultats)
-```
+Chaque sous-dossier contient ses propres dépendances et guides d'exécution détaillés.
 
----
-
-## 🚀 Utilisation
-
-### Installation
-
-1. Télécharger ou cloner ce dossier
-2. Créer un fichier `.env` à la racine (basé sur le modèle `.env.example`)
-3. Renseigner votre clé API OpenAI réelle :
+1. **Cloner le dépôt** :
    ```bash
-   OPENAI_API_KEY=sk-proj-XXXXXXXXXXXXX
+   git clone https://github.com/outmansk/SMA_TPs.git
+   cd SMA_TPs
    ```
-
-### Exécution du Notebook
-
-- **Option 1 : Google Colab (Recommandé)**  
-  Ouvrir `prompttoken.ipynb` directement dans Google Colab. Ajoutez votre clé API OpenAI dans la section **Secrets (clé 🔑)** sous le nom `OPENAI_API_KEY`.
-- **Option 2 : Jupyter en local**  
-  Lancez votre serveur Jupyter local et exécutez les cellules pas à pas :
-  ```bash
-  jupyter notebook prompttoken.ipynb
-  ```
+2. **Pour le TP2 (Prompt Engineering)**, n'oubliez pas de configurer votre clé d'API OpenAI dans un fichier `.env` basé sur `.env.example`.
 
 ---
 
-## 📊 Résultats Principaux
+## 🎓 Concepts Clés Maîtrisés
 
-### Phase 1: Tokenisation avec Tiktoken
-- **Nombre de tokens :** `15` tokens
-- **Ratio tokens/caractères :** `0.203`
-- **Observations :** Le français est géré de manière extrêmement optimisée avec le tokenizer `o200k_base` de GPT-4o. Les caractères spéciaux et accents ne causent aucune fragmentation excessive.
-
-### Phase 2: OpenAI (GPT-4o)
-- ✅ Réponse obtenue avec succès
-- **Qualité :** Excellente, très professionnelle et bien structurée en markdown.
-- **Temps de réponse :** ~1.5 seconde via l'API LangChain.
-
-### Phase 3: Ollama (Local)
-- **Modèle :** qwen3.5:cloud (ou équivalent local)
-- **Statut :** Prêt à être exécuté localement en offline sur le port `11434`.
-- **Observations :** Parfait pour la confidentialité souveraine et la gratuité, offre un contrôle total de l'environnement d'exécution.
-
-### Phase 4: Sentiment Analysis
-- ✅ 3 textes testés et évalués avec un prompt système structurant les sorties.
-- **Précision :** 100% de concordance sur les sentiments (Positif, Négatif, Neutre) avec des justifications claires et cohérentes.
-
----
-
-## 🔍 Comparaison Synthétique : OpenAI vs Ollama
-
-| Critère | OpenAI (GPT-4o) | Ollama (Local) |
-| :--- | :--- | :--- |
-| **Vitesse** | Très rapide (Cloud optimisé) | Dépend de la machine (CPU vs GPU local) |
-| **Qualité** | Exceptionnelle (État de l'art) | Très bonne (selon la taille du modèle) |
-| **Coût** | Payant (à la consommation) | 100% Gratuit |
-| **Infrastructure** | Cloud distant | Local |
-| **Confidentialité** | Transit par les serveurs d'OpenAI | Totalement privé (offline) |
-
----
-
-## 🎓 Concepts Appris
-
-- ✅ Fonctionnement de la tokenisation (encodage/décodage) et optimisation du contexte.
-- ✅ Communication avec les API LLM distantes via LangChain.
-- ✅ Configuration de LLM locaux avec Ollama et intégration dans un notebook.
-- ✅ Conception de prompts robustes (System prompt, User prompt) pour l'analyse de sentiment.
-
----
-
-## 👤 Auteur
-
-**Outman** - Étudiant en Master / S4 IA  
-**Année Universitaire :** 2025-2026
+- **Apprentissage Profond** : Rétropropagation, MLP, fonctions d'activation, optimisation par gradient.
+- **NLP & GenAI** : Tokenisation, Prompt Engineering, orchestration de LLMs avec LangChain (OpenAI & Ollama).
+- **Systèmes Distribués** : Modélisation comportementale et communication au sein de Systèmes Multi-Agents.

@@ -89,3 +89,14 @@ output/
 .cache/
 .coverage
 htmlcov/
+
+# Modèles d'instructions et guides prof à ignorer à la racine
+ENVOI_AU_PROF_RESUME.txt
+FICHIERS_EXEMPLE_A_CREER.md
+GUIDE_ETAPE_PAR_ETAPE.md
+GUIDE_STRUCTURATION_DOSSIER.md
+INDEX_COMPLET.md
+LISEZMOI_EN_PREMIER.txt
+tp2_envoi_prof_summary.html
+TP2_Prompt_Engineering_GoogleColab.ipynb
+
