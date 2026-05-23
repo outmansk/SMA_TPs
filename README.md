@@ -14,7 +14,9 @@ Le dépôt est structuré en sous-dossiers indépendants pour chaque TP :
 ### 📓 [TP1 : Rétropropagation de l'Erreur](./TP1_Retropropagation/)
 * **Description** : Implémentation et étude du processus de rétropropagation de l'erreur dans un réseau de neurones artificiels (Multi-Layer Perceptron).
 * **Fichiers** :
-  - `TP-RetropropagationErreure.ipynb` : Notebook principal contenant le modèle, l'entraînement et l'analyse de convergence.
+  - `TP1_Atelier_Reseaux_Neurones.ipynb` : Notebook principal contenant les Exercices 1 (ReLU à la main), 2 (Moons classification) et 3 (Classification de vin 🍷) complétés et validés.
+  - `REPONSES.md` : Rapport théorique et pratique de synthèse (avec équations LaTeX de rétropropagation, analyse d'hyperparamètres et réponses au Quiz).
+  - `TP-RetropropagationErreure.ipynb` : Notebook de base contenant la théorie mathématique de la rétropropagation.
 
 ### 📓 [TP2 : Prompt Engineering & Analyse de Sentiment](./TP2_Prompt_Engineering/)
 * **Description** : Utilisation des grands modèles de langage (LLM) pour des tâches de classification de texte (analyse de sentiment), tokenisation via Tiktoken et comparaison d'API (OpenAI vs Ollama local).
