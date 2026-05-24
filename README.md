@@ -11,12 +11,13 @@ Ce dépôt regroupe l'ensemble des Travaux Pratiques (TP) réalisés dans le cad
 
 Le dépôt est structuré en sous-dossiers indépendants pour chaque TP :
 
-### 📓 [TP1 : Rétropropagation de l'Erreur](./TP1_Retropropagation/)
-* **Description** : Implémentation et étude du processus de rétropropagation de l'erreur dans un réseau de neurones artificiels (Multi-Layer Perceptron).
+### 📓 [TP1 : Tokenisation & Premier Contact LLM](./TP1_SMA/)
+* **Description** : Prise en main de l'environnement (UV, venv), exploration de la tokenisation avec Tiktoken, et premier appel à un LLM (Google Gemini) via LangChain avec un prompt structuré (rôle système + message utilisateur).
 * **Fichiers** :
-  - `TP1_Atelier_Reseaux_Neurones.ipynb` : Notebook principal contenant les Exercices 1 (ReLU à la main), 2 (Moons classification) et 3 (Classification de vin 🍷) complétés et validés.
-  - `REPONSES.md` : Rapport théorique et pratique de synthèse (avec équations LaTeX de rétropropagation, analyse d'hyperparamètres et réponses au Quiz).
-  - `TP-RetropropagationErreure.ipynb` : Notebook de base contenant la théorie mathématique de la rétropropagation.
+  - `sma_(1).ipynb` : Notebook principal couvrant la tokenisation et l'appel LLM.
+  - `REPONSES.md` : Rapport théorique et pratique (analyse des tokens, observations sur le tokenizer).
+  - `screenshots tp 1/` : Captures d'écran des sorties du notebook.
+
 
 ### 📓 [TP2 : Prompt Engineering & Analyse de Sentiment](./TP2_Prompt_Engineering/)
 * **Description** : Utilisation des grands modèles de langage (LLM) pour des tâches de classification de texte (analyse de sentiment), tokenisation via Tiktoken et comparaison d'API (OpenAI vs Ollama local).
